@@ -1,0 +1,6 @@
+names:
+- fall
+- not fallen
+nc: 2
+train: C:/Users/ASUS/Desktop/Fall_Detection/fall_dataset/fall_dataset/images/train
+val: C:/Users/ASUS/Desktop/Fall_Detection/fall_dataset/fall_dataset/images/val
